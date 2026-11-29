@@ -37,7 +37,7 @@ npm run preview   # serve o build
 
 ## Autoria
 
-Feito por [nuvem](https://github.com/CloudNine-dav), do [Nuvrix Group](https://github.com/Nuvrix-Group).
+Feito por [CloudNine](https://github.com/CloudNine-dav), do [Nuvrix Group](https://github.com/Nuvrix-Group).
 
 ## Créditos
 
