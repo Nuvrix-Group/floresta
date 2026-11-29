@@ -11,6 +11,10 @@ npm run build     # saída estática em dist/
 npm run preview   # serve o build
 ```
 
+## Publicação
+
+Cada push na branch `main` gera o build e publica o site no GitHub Pages (`.github/workflows/deploy.yml`). O `vite.config.js` usa caminhos relativos, então o mesmo build funciona em qualquer conta, como `usuario.github.io/floresta/`.
+
 ## Como foi montado
 
 - `index.html` traz a marcação semântica das cinco cenas. Cada imagem é um `<picture>` com fontes AVIF/WebP de 640 a 2400w e `width`/`height` intrínsecos, para que nada se desloque durante o carregamento.
