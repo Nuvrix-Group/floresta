@@ -4,3 +4,6 @@ dist/
 *.log
 .DS_Store
 Thumbs.db
+
+# Arquivos locais do impeccable (fora do repositório)
+.impeccable/
