@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FLORESTA</title>
+    <meta name="description" content="Uma caminhada cinematográfica por uma floresta: a luz atravessando a copa, as camadas de verde abaixo dela e a névoa adiante." />
+    <meta name="theme-color" content="#050806" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/bodoni-moda-opsz-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      fetchpriority="high"
+      media="(max-aspect-ratio: 2/3)"
+      imagesrcset="/images/edge-tall-720.avif 720w, /images/edge-tall-1100.avif 1100w"
+      imagesizes="max(104vw, 62.4vh)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      fetchpriority="high"
+      media="not all and (max-aspect-ratio: 2/3)"
+      imagesrcset="/images/edge-640.avif 640w, /images/edge-1024.avif 1024w, /images/edge-1600.avif 1600w, /images/edge-2400.avif 2400w"
+      imagesizes="max(104vw, 139vh)"
+    />
+    <script>
+      // Motion is opt-in: content stays fully visible if scripts or motion are unavailable.
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('js');
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) root.classList.add('motion');
+        setTimeout(function () {
+          if (!window.__forest) root.classList.remove('motion');
+        }, 4000);
+      })();
+    </script>
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Pular para o conteúdo</a>
+
+    <header class="nav">
+      <a class="nav__home" href="#inicio">Floresta</a>
+      <nav aria-label="Seções">
+        <ul class="nav__list">
+          <li><a href="#luz">Luz</a></li>
+          <li><a href="#profundidade">Profundidade</a></li>
+          <li><a href="#nevoa">Névoa</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <!-- 1 · Edge -->
+      <section class="hero" id="inicio" aria-labelledby="hero-title" tabindex="-1">
+        <div class="hero__frame">
+          <div class="hero__media">
+            <picture>
+              <source media="(max-aspect-ratio: 2/3)" type="image/avif" srcset="/images/edge-tall-720.avif 720w, /images/edge-tall-1100.avif 1100w" sizes="max(104vw, 62.4vh)" />
+              <source media="(max-aspect-ratio: 2/3)" type="image/webp" srcset="/images/edge-tall-720.webp 720w, /images/edge-tall-1100.webp 1100w" sizes="max(104vw, 62.4vh)" />
+              <source type="image/avif" srcset="/images/edge-640.avif 640w, /images/edge-1024.avif 1024w, /images/edge-1600.avif 1600w, /images/edge-2400.avif 2400w" sizes="max(104vw, 139vh)" />
+              <source type="image/webp" srcset="/images/edge-640.webp 640w, /images/edge-1024.webp 1024w, /images/edge-1600.webp 1600w, /images/edge-2400.webp 2400w" sizes="max(104vw, 139vh)" />
+              <img
+                src="/images/edge-1600.jpg"
+                alt="Sol baixo entrando entre troncos altos e retos de abeto, sobre um chão de floresta coberto de musgo."
+                width="2800"
+                height="2100"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div class="hero__shade" aria-hidden="true"></div>
+          <canvas class="motes" data-motes="hero" aria-hidden="true"></canvas>
+
+          <div class="hero__copy">
+            <p class="hero__line"><span>Entre devagar e deixe os olhos</span> <span>se acostumarem ao verde.</span></p>
+            <a class="hero__cue" href="#limiar"><span class="hero__cue-label">Adentre</span><span class="hero__cue-line" aria-hidden="true"></span></a>
+            <h1 class="wordmark" id="hero-title" aria-label="Floresta">
+              <span class="wordmark__l" aria-hidden="true"><span>F</span></span><span class="wordmark__l" aria-hidden="true"><span>L</span></span><span class="wordmark__l" aria-hidden="true"><span>O</span></span><span class="wordmark__l" aria-hidden="true"><span>R</span></span><span class="wordmark__l" aria-hidden="true"><span>E</span></span><span class="wordmark__l" aria-hidden="true"><span>S</span></span><span class="wordmark__l" aria-hidden="true"><span>T</span></span><span class="wordmark__l" aria-hidden="true"><span>A</span></span>
+            </h1>
+          </div>
+
+          <canvas class="mist" data-mist="hero" aria-hidden="true"></canvas>
+          <div class="hero__dim" aria-hidden="true"></div>
+          <div class="hero__veil" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- 2 · Threshold -->
+      <section class="threshold" id="limiar" aria-labelledby="threshold-title" tabindex="-1">
+        <div class="threshold__text">
+          <h2 class="display" id="threshold-title">Uma floresta não é uma paisagem.</h2>
+          <p class="lede">Ela se fecha ao seu redor aos poucos: primeiro o som, depois a luz, depois o ar fresco e úmido sob a copa.</p>
+        </div>
+
+        <figure class="plate plate--tall">
+          <div class="plate__clip">
+            <picture>
+              <source type="image/avif" srcset="/images/threshold-path-640.avif 640w, /images/threshold-path-1024.avif 1024w, /images/threshold-path-1600.avif 1600w" sizes="(min-width: 64em) 42vw, 88vw" />
+              <source type="image/webp" srcset="/images/threshold-path-640.webp 640w, /images/threshold-path-1024.webp 1024w, /images/threshold-path-1600.webp 1600w" sizes="(min-width: 64em) 42vw, 88vw" />
+              <img
+                src="/images/threshold-path-1600.jpg"
+                alt="Uma trilha estreita de terra entrando num bosque escuro de abetos, com uma luz enevoada entre os troncos."
+                width="2800"
+                height="4200"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+        </figure>
+
+        <figure class="plate plate--wide">
+          <div class="plate__clip">
+            <picture>
+              <source type="image/avif" srcset="/images/threshold-mist-640.avif 640w, /images/threshold-mist-1024.avif 1024w, /images/threshold-mist-1600.avif 1600w, /images/threshold-mist-2400.avif 2400w" sizes="(min-width: 64em) 52vw, 78vw" />
+              <source type="image/webp" srcset="/images/threshold-mist-640.webp 640w, /images/threshold-mist-1024.webp 1024w, /images/threshold-mist-1600.webp 1600w, /images/threshold-mist-2400.webp 2400w" sizes="(min-width: 64em) 52vw, 78vw" />
+              <img
+                src="/images/threshold-mist-1600.jpg"
+                alt="Vegetação rasteira brilhando num bolsão de névoa clara entre troncos escuros."
+                width="2800"
+                height="1867"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+        </figure>
+      </section>
+
+      <!-- 3 · Light -->
+      <section class="light" id="luz" aria-labelledby="light-title" tabindex="-1">
+        <div class="light__frame">
+          <div class="light__aperture">
+            <picture>
+              <source media="(max-aspect-ratio: 2/3)" type="image/avif" srcset="/images/light-tall-720.avif 720w, /images/light-tall-1100.avif 1100w" sizes="max(100vw, 60vh)" />
+              <source media="(max-aspect-ratio: 2/3)" type="image/webp" srcset="/images/light-tall-720.webp 720w, /images/light-tall-1100.webp 1100w" sizes="max(100vw, 60vh)" />
+              <source type="image/avif" srcset="/images/light-640.avif 640w, /images/light-1024.avif 1024w, /images/light-1600.avif 1600w, /images/light-2400.avif 2400w" sizes="max(100vw, 134vh)" />
+              <source type="image/webp" srcset="/images/light-640.webp 640w, /images/light-1024.webp 1024w, /images/light-1600.webp 1600w, /images/light-2400.webp 2400w" sizes="max(100vw, 134vh)" />
+              <img
+                src="/images/light-1600.jpg"
+                alt="Feixes de sol da manhã atravessando fileiras de pinheiros finos e iluminando a névoa entre eles."
+                width="2800"
+                height="2100"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <canvas class="motes" data-motes="light" aria-hidden="true"></canvas>
+          </div>
+          <div class="light__side light__side--l" aria-hidden="true"></div>
+          <div class="light__side light__side--r" aria-hidden="true"></div>
+          <div class="light__copy">
+            <h2 class="display" id="light-title">A luz chega tarde.</h2>
+            <p class="light__note">A copa retém quase todo o sol. O que alcança o chão desce em feixes lentos e estreitos.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 · Depth -->
+      <section class="depth" id="profundidade" aria-labelledby="depth-title" tabindex="-1">
+        <h2 class="visually-hidden" id="depth-title">Profundidade: da copa ao chão da floresta</h2>
+        <div class="depth__frame">
+          <ol class="strata">
+            <li class="stratum stratum--canopy">
+              <div class="stratum__media">
+                <picture>
+                  <source media="(orientation: landscape)" type="image/avif" srcset="/images/canopy-wide-640.avif 640w, /images/canopy-wide-1024.avif 1024w, /images/canopy-wide-1600.avif 1600w, /images/canopy-wide-2400.avif 2400w" sizes="max(100vw, 160vh)" />
+                  <source media="(orientation: landscape)" type="image/webp" srcset="/images/canopy-wide-640.webp 640w, /images/canopy-wide-1024.webp 1024w, /images/canopy-wide-1600.webp 1600w, /images/canopy-wide-2400.webp 2400w" sizes="max(100vw, 160vh)" />
+                  <source type="image/avif" srcset="/images/canopy-640.avif 640w, /images/canopy-1024.avif 1024w, /images/canopy-1600.avif 1600w, /images/canopy-2400.avif 2400w" sizes="max(100vw, 67vh)" />
+                  <source type="image/webp" srcset="/images/canopy-640.webp 640w, /images/canopy-1024.webp 1024w, /images/canopy-1600.webp 1600w, /images/canopy-2400.webp 2400w" sizes="max(100vw, 67vh)" />
+                  <img src="/images/canopy-1600.jpg" alt="Vista de baixo para cima de um anel de troncos gigantes até as copas que se fecham no alto." width="2800" height="4194" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <div class="stratum__copy">
+                <h3 class="stratum__title">Copa</h3>
+                <p>As copas se encontram no alto e fecham o céu em poucas frestas de luz.</p>
+              </div>
+            </li>
+            <li class="stratum stratum--understory">
+              <div class="stratum__media">
+                <picture>
+                  <source media="(max-aspect-ratio: 2/3)" type="image/avif" srcset="/images/understory-tall-720.avif 720w, /images/understory-tall-1100.avif 1100w" sizes="max(100vw, 60vh)" />
+                  <source media="(max-aspect-ratio: 2/3)" type="image/webp" srcset="/images/understory-tall-720.webp 720w, /images/understory-tall-1100.webp 1100w" sizes="max(100vw, 60vh)" />
+                  <source type="image/avif" srcset="/images/understory-640.avif 640w, /images/understory-1024.avif 1024w, /images/understory-1600.avif 1600w, /images/understory-2400.avif 2400w" sizes="max(100vw, 150vh)" />
+                  <source type="image/webp" srcset="/images/understory-640.webp 640w, /images/understory-1024.webp 1024w, /images/understory-1600.webp 1600w, /images/understory-2400.webp 2400w" sizes="max(100vw, 150vh)" />
+                  <img src="/images/understory-1600.jpg" alt="Uma árvore antiga de galhos largos, coberta de musgo e cipós, numa clareira verde." width="2800" height="1867" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <div class="stratum__copy">
+                <h3 class="stratum__title">Sub-bosque</h3>
+                <p>Abaixo delas o ar fica parado, e o musgo sobe pelos troncos mais antigos.</p>
+              </div>
+            </li>
+            <li class="stratum stratum--floor">
+              <div class="stratum__media">
+                <picture>
+                  <source media="(max-aspect-ratio: 2/3)" type="image/avif" srcset="/images/floor-tall-720.avif 720w, /images/floor-tall-1100.avif 1100w" sizes="max(100vw, 60vh)" />
+                  <source media="(max-aspect-ratio: 2/3)" type="image/webp" srcset="/images/floor-tall-720.webp 720w, /images/floor-tall-1100.webp 1100w" sizes="max(100vw, 60vh)" />
+                  <source type="image/avif" srcset="/images/floor-640.avif 640w, /images/floor-1024.avif 1024w, /images/floor-1600.avif 1600w, /images/floor-2400.avif 2400w" sizes="max(100vw, 151vh)" />
+                  <source type="image/webp" srcset="/images/floor-640.webp 640w, /images/floor-1024.webp 1024w, /images/floor-1600.webp 1600w, /images/floor-2400.webp 2400w" sizes="max(100vw, 151vh)" />
+                  <img src="/images/floor-1600.jpg" alt="Folhas de samambaia se desenrolando numa espiral densa de verde profundo." width="2800" height="1855" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <div class="stratum__copy">
+                <h3 class="stratum__title">Chão</h3>
+                <p>As samambaias se abrem na penumbra, onde quase nada chega a secar.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="gauge" aria-hidden="true">
+            <span class="gauge__track"><span class="gauge__mark"></span></span>
+            <ol class="gauge__list">
+              <li class="is-active">Copa</li>
+              <li>Sub-bosque</li>
+              <li>Chão</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 · Mist -->
+      <section class="close" id="nevoa" aria-labelledby="mist-title" tabindex="-1">
+        <div class="close__media">
+          <picture>
+            <source media="(orientation: portrait)" type="image/avif" srcset="/images/mist-tall-640.avif 640w, /images/mist-tall-1024.avif 1024w, /images/mist-tall-1600.avif 1600w" sizes="max(100vw, 75vh)" />
+            <source media="(orientation: portrait)" type="image/webp" srcset="/images/mist-tall-640.webp 640w, /images/mist-tall-1024.webp 1024w, /images/mist-tall-1600.webp 1600w" sizes="max(100vw, 75vh)" />
+            <source type="image/avif" srcset="/images/mist-wide-640.avif 640w, /images/mist-wide-1024.avif 1024w, /images/mist-wide-1600.avif 1600w, /images/mist-wide-2400.avif 2400w" sizes="max(100vw, 169vh)" />
+            <source type="image/webp" srcset="/images/mist-wide-640.webp 640w, /images/mist-wide-1024.webp 1024w, /images/mist-wide-1600.webp 1600w, /images/mist-wide-2400.webp 2400w" sizes="max(100vw, 169vh)" />
+            <img src="/images/mist-wide-1600.jpg" alt="Morros cobertos de pinheiros se dissolvendo numa névoa baixa e branca." width="2800" height="1860" loading="lazy" decoding="async" />
+          </picture>
+        </div>
+        <canvas class="mist" data-mist="close" aria-hidden="true"></canvas>
+        <div class="close__shade" aria-hidden="true"></div>
+        <div class="close__copy">
+          <h2 class="display display--ink" id="mist-title">Saia em silêncio.</h2>
+          <p class="close__note">A névoa fecha o caminho atrás de você.</p>
+          <a class="close__back" href="#inicio">Voltar à orla da mata</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__lead">
+        <p class="footer__mark">Floresta</p>
+        <p class="footer__about">Um estudo visual sobre luz, profundidade e névoa.</p>
+      </div>
+      <dl class="footer__credits">
+        <div class="footer__role">
+          <dt>Feito por</dt>
+          <dd><a class="footer__name" href="https://github.com/CloudNine-dav" rel="me">nuvem</a></dd>
+        </div>
+        <div class="footer__role">
+          <dt>Equipe</dt>
+          <dd>
+            <a class="footer__name" href="https://github.com/Nuvrix-Group">Nuvrix Group</a>
+            <ul class="footer__crew" aria-label="Membros do Nuvrix Group">
+              <li><a href="https://github.com/CloudNine-dav">nuvem</a></li>
+              <li><a href="https://github.com/gkaaue085-ctrl">gkaaue</a></li>
+              <li><a href="https://github.com/gusttzvo">gusttzvo</a></li>
+              <li><a href="https://github.com/joaoguilhermesampaio07-png">NEIRJO</a></li>
+              <li><a href="https://github.com/valdecizz">valdecizz</a></li>
+            </ul>
+          </dd>
+        </div>
+        <div class="footer__role footer__role--photo">
+          <dt>Fotografia</dt>
+          <dd>
+            <a href="https://unsplash.com">Unsplash</a>, sob a <a href="https://unsplash.com/license">Licença Unsplash</a>,
+            com cor tratada para este estudo.
+          </dd>
+        </div>
+      </dl>
+    </footer>
+  </body>
+</html>

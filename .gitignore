@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+Thumbs.db
+
+# Capturas de revisão geradas localmente (dezenas de MB, recriáveis)
+.impeccable/review/
+.impeccable/hook.cache.json

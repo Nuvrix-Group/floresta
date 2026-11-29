@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-29T17:16:13.301Z",
+        "reason": "agent triage: all five hits are full-bleed photographic frames (hero__frame, stratum, close) whose flush children are edge-to-edge images/canvases, not text against a box edge; text layers carry gutter padding"
+      }
+    ]
+  }
+}

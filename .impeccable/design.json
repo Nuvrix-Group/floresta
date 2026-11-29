@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T12:00:00.000Z",
+  "title": "Design System: FLORESTA",
+  "extensions": {
+    "colorMeta": {
+      "mist": {
+        "role": "primary",
+        "displayName": "Mist White",
+        "canonical": "#e9ece4",
+        "tonalRamp": [
+          "oklch(18% 0.008 125)",
+          "oklch(29% 0.010 125)",
+          "oklch(41% 0.012 125)",
+          "oklch(53% 0.013 125)",
+          "oklch(65% 0.013 125)",
+          "oklch(77% 0.012 125)",
+          "oklch(87% 0.010 125)",
+          "oklch(94% 0.008 125)"
+        ]
+      },
+      "lichen": {
+        "role": "secondary",
+        "displayName": "Pale Lichen",
+        "canonical": "#c4cdb8",
+        "tonalRamp": [
+          "oklch(18% 0.012 128)",
+          "oklch(29% 0.018 128)",
+          "oklch(41% 0.022 128)",
+          "oklch(53% 0.025 128)",
+          "oklch(65% 0.026 128)",
+          "oklch(74% 0.026 128)",
+          "oklch(84% 0.024 128)",
+          "oklch(94% 0.012 128)"
+        ]
+      },
+      "sun": {
+        "role": "tertiary",
+        "displayName": "Low Sun Gold",
+        "canonical": "#d8c48a",
+        "tonalRamp": [
+          "oklch(18% 0.025 90)",
+          "oklch(29% 0.040 90)",
+          "oklch(41% 0.055 90)",
+          "oklch(53% 0.068 90)",
+          "oklch(65% 0.078 90)",
+          "oklch(82% 0.080 90)",
+          "oklch(89% 0.060 90)",
+          "oklch(95% 0.030 90)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Forest-Shadow Black",
+        "canonical": "#050806",
+        "tonalRamp": [
+          "oklch(12% 0.008 155)",
+          "oklch(15% 0.010 155)",
+          "oklch(25% 0.016 155)",
+          "oklch(38% 0.020 155)",
+          "oklch(52% 0.020 155)",
+          "oklch(66% 0.016 155)",
+          "oklch(80% 0.010 155)",
+          "oklch(94% 0.005 155)"
+        ]
+      },
+      "canopy": {
+        "role": "neutral",
+        "displayName": "Canopy Green",
+        "canonical": "#0d1610",
+        "tonalRamp": [
+          "oklch(15% 0.016 152)",
+          "oklch(19% 0.020 152)",
+          "oklch(29% 0.026 152)",
+          "oklch(41% 0.030 152)",
+          "oklch(54% 0.028 152)",
+          "oklch(67% 0.022 152)",
+          "oklch(81% 0.014 152)",
+          "oklch(94% 0.006 152)"
+        ]
+      },
+      "fir": {
+        "role": "neutral",
+        "displayName": "Fir Green",
+        "canonical": "#1b2a1f",
+        "tonalRamp": [
+          "oklch(15% 0.018 150)",
+          "oklch(26% 0.026 150)",
+          "oklch(36% 0.032 150)",
+          "oklch(47% 0.034 150)",
+          "oklch(58% 0.032 150)",
+          "oklch(70% 0.026 150)",
+          "oklch(82% 0.016 150)",
+          "oklch(94% 0.007 150)"
+        ]
+      },
+      "moss": {
+        "role": "neutral",
+        "displayName": "Moss Green",
+        "canonical": "#4f6140",
+        "tonalRamp": [
+          "oklch(15% 0.025 128)",
+          "oklch(26% 0.040 128)",
+          "oklch(36% 0.050 128)",
+          "oklch(46% 0.055 128)",
+          "oklch(58% 0.056 128)",
+          "oklch(70% 0.050 128)",
+          "oklch(82% 0.035 128)",
+          "oklch(94% 0.015 128)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0d1610",
+        "tonalRamp": [
+          "oklch(15% 0.016 152)",
+          "oklch(19% 0.020 152)",
+          "oklch(29% 0.026 152)",
+          "oklch(41% 0.030 152)",
+          "oklch(54% 0.028 152)",
+          "oklch(67% 0.022 152)",
+          "oklch(81% 0.014 152)",
+          "oklch(94% 0.006 152)"
+        ]
+      },
+      "mist-field": {
+        "role": "neutral",
+        "displayName": "Mist Field",
+        "canonical": "#d9ded6",
+        "tonalRamp": [
+          "oklch(18% 0.008 135)",
+          "oklch(29% 0.010 135)",
+          "oklch(41% 0.011 135)",
+          "oklch(53% 0.012 135)",
+          "oklch(65% 0.012 135)",
+          "oklch(77% 0.011 135)",
+          "oklch(89% 0.010 135)",
+          "oklch(95% 0.006 135)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The FLORESTA wordmark only; 16.8vw under 37.5em."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Scene headings and strata titles; short measures (9 to 11ch), balanced wrap."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Serif home link and footer mark; step-0 on phones."
+      },
+      "body-large": {
+        "displayName": "Body Large",
+        "purpose": "Ledes and scene notes, 30 to 36ch, usually Pale Lichen."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base text and the closing return link."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav, scroll cue, depth gauge, skip link, footer; sentence case."
+      }
+    },
+    "shadows": [
+      {
+        "name": "text-glow",
+        "value": "0 1px 18px rgb(5 8 6 / 0.6)",
+        "purpose": "Halo under light text sitting directly on bright photograph (hero line)."
+      },
+      {
+        "name": "text-glow-tight",
+        "value": "0 1px 12px rgb(5 8 6 / 0.85)",
+        "purpose": "Depth gauge labels over sky-lit foliage."
+      },
+      {
+        "name": "strata-text-glow",
+        "value": "0 1px 14px rgb(5 8 6 / 0.75)",
+        "purpose": "Depth scene body copy, over the layer's scrim."
+      },
+      {
+        "name": "strata-title-glow",
+        "value": "0 1px 24px rgb(5 8 6 / 0.45)",
+        "purpose": "Depth scene strata titles."
+      },
+      {
+        "name": "mark-halo",
+        "value": "0 0 0 3px rgb(5 8 6 / 0.55)",
+        "purpose": "Ring separating the gold gauge mark from foliage."
+      },
+      {
+        "name": "nav-shade",
+        "value": "linear-gradient(rgb(5 8 6 / 0.55), rgb(5 8 6 / 0))",
+        "purpose": "Shade behind the fixed nav, extending 2.5rem below it."
+      },
+      {
+        "name": "light-side-feather",
+        "value": "linear-gradient(to right, rgb(5 8 6 / 0.8) calc(100% - var(--feather)), rgb(5 8 6 / 0.72) calc(100% - var(--feather) * 0.8), rgb(5 8 6 / 0.52) calc(100% - var(--feather) * 0.6), rgb(5 8 6 / 0.28) calc(100% - var(--feather) * 0.4), rgb(5 8 6 / 0.08) calc(100% - var(--feather) * 0.2), rgb(5 8 6 / 0) 100%); --feather: clamp(3rem, 1.5rem + 6vw, 9rem)",
+        "purpose": "Smoothstep-feathered dark sides of the Light scene, drawn apart by scroll."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "CSS state transitions: nav, underlines, cue, links (0.4 to 0.7s)."
+      },
+      {
+        "name": "opt-in",
+        "value": "html.motion set before first paint unless prefers-reduced-motion; removed after 4s if the script never boots",
+        "purpose": "Gates sticky frames, hidden initial states, motes and smooth scroll."
+      },
+      {
+        "name": "smooth-scroll",
+        "value": "Lenis lerp 0.085, wheelMultiplier 0.9; anchor scroll 2.4s, ease 1-(1-t)^4",
+        "purpose": "Unhurried walking pace."
+      },
+      {
+        "name": "hero-intro",
+        "value": "veil 2.8s power2.inOut; photo 1.14 to 1 over 3.6s power3.out; letters yPercent 105 to 0, 1.9s expo.out, stagger 0.085",
+        "purpose": "Eyes adjusting to the dark."
+      },
+      {
+        "name": "line-reveal",
+        "value": "SplitText masked lines, yPercent 112 to 0, 1.5s expo.out, stagger 0.1, once",
+        "purpose": "Every scene heading."
+      },
+      {
+        "name": "plate-wipe",
+        "value": "clip-path inset(100% 0 0 0) to inset(0), 1.9s expo.inOut; image 1.32 to 1 over 2.6s expo.out",
+        "purpose": "Threshold plates."
+      },
+      {
+        "name": "scrub",
+        "value": "ScrollTrigger scrub true (hero, close) or 0.8 (light, depth)",
+        "purpose": "Scroll-driven scenes; sticky frames over 175svh, 280svh, 380svh tracks."
+      },
+      {
+        "name": "cue",
+        "value": "2.8s ease-out infinite",
+        "purpose": "Hairline segment travelling down the scroll cue."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "max-width: 37.49em"
+      },
+      {
+        "name": "tablet-down",
+        "value": "max-width: 63.99em"
+      },
+      {
+        "name": "desktop",
+        "value": "min-width: 64em"
+      },
+      {
+        "name": "portrait-crop",
+        "value": "max-aspect-ratio: 2/3"
+      },
+      {
+        "name": "portrait",
+        "value": "orientation: portrait"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Transparent fixed bar: serif home link, three sans section links with a drawn-in underline.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-nav-home\" href=\"#\">Floresta</a><ul class=\"ds-nav-list\"><li><a href=\"#\" aria-current=\"location\">Luz</a></li><li><a href=\"#\">Profundidade</a></li><li><a href=\"#\">Névoa</a></li></ul></header>",
+      "css": ".ds-nav { position: relative; display: flex; align-items: center; justify-content: space-between; gap: var(--space-s); padding: clamp(1rem, 0.7rem + 1.2vw, 1.75rem) var(--gutter); background: linear-gradient(rgb(5 8 6 / 0.55), rgb(5 8 6 / 0)), var(--fir); color: var(--mist); font-family: var(--sans); font-size: var(--step--1); font-weight: 500; letter-spacing: 0.02em; } .ds-nav a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: none; } .ds-nav-home { font-family: var(--serif); font-size: var(--step-1); font-weight: 500; letter-spacing: 0.01em; } .ds-nav-list { display: flex; gap: clamp(1.1rem, 0.6rem + 2vw, 2.75rem); margin: 0; padding: 0; list-style: none; } .ds-nav-list a { position: relative; opacity: 0.78; transition: opacity 0.4s var(--ease-out); } .ds-nav-list a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0.7rem; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform 0.5s var(--ease-out); } .ds-nav-list a:hover, .ds-nav-list a[aria-current] { opacity: 1; } .ds-nav-list a:hover::after, .ds-nav-list a[aria-current]::after { transform: scaleX(1); } .ds-nav a:focus-visible { outline: 2px solid var(--sun); outline-offset: 4px; border-radius: 2px; }"
+    },
+    {
+      "name": "Scroll Cue",
+      "kind": "custom",
+      "refersTo": "scroll-cue",
+      "description": "Label beside a 1px hairline track with a travelling segment; hero only.",
+      "html": "<div class=\"ds-cue-wrap\"><a class=\"ds-cue\" href=\"#\"><span>Step inside</span><span class=\"ds-cue-line\" aria-hidden=\"true\"></span></a></div>",
+      "css": ".ds-cue-wrap { background: var(--ground); padding: 1.5rem; } .ds-cue { display: inline-flex; align-items: center; gap: 0.9rem; min-height: 44px; font-family: var(--sans); font-size: var(--step--1); font-weight: 500; letter-spacing: 0.02em; color: var(--lichen); text-decoration: none; transition: color 0.4s var(--ease-out); } .ds-cue:hover { color: var(--mist); } .ds-cue:focus-visible { outline: 2px solid var(--sun); outline-offset: 4px; border-radius: 2px; } .ds-cue-line { position: relative; width: 1px; height: 2.75rem; overflow: hidden; background: rgb(233 236 228 / 0.18); } .ds-cue-line::after { content: ''; position: absolute; inset: 0; background: var(--mist); animation: ds-cue 2.8s var(--ease-out) infinite; } @keyframes ds-cue { 0% { transform: translateY(-100%); } 55%, 100% { transform: translateY(100%); } } @media (prefers-reduced-motion: reduce) { .ds-cue-line::after { animation: none; transform: translateY(-100%); } }"
+    },
+    {
+      "name": "Scene Heading and Lede",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Short Didone statement over a light-sans lede in Pale Lichen, set on ground.",
+      "html": "<div class=\"ds-scene\"><h2 class=\"ds-display\">Uma floresta não é uma paisagem.</h2><p class=\"ds-lede\">Ela se fecha ao seu redor aos poucos: primeiro o som, depois a luz, depois o ar fresco e úmido sob a copa.</p></div>",
+      "css": ".ds-scene { background: var(--ground); color: var(--mist); padding: var(--space-m) var(--gutter); } .ds-display { margin: 0; max-width: 11ch; font-family: var(--serif); font-weight: 400; font-size: var(--display-l); font-optical-sizing: auto; line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance; } .ds-lede { margin: var(--space-m) 0 0; max-width: 34ch; font-family: var(--sans); font-size: var(--step-1); font-weight: 300; line-height: 1.55; color: var(--lichen); }"
+    },
+    {
+      "name": "Plate",
+      "kind": "card",
+      "refersTo": "plate",
+      "description": "Unframed, square-edged photograph on a Canopy Green placeholder, revealed by an upward wipe.",
+      "html": "<figure class=\"ds-plate\"><div class=\"ds-plate-clip\"></div></figure>",
+      "css": ".ds-plate { margin: 0; width: 240px; } .ds-plate-clip { aspect-ratio: 2 / 3; overflow: hidden; border-radius: 0; background: var(--canopy); animation: ds-wipe 1.9s cubic-bezier(0.87, 0, 0.13, 1) both; } @keyframes ds-wipe { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } } @media (prefers-reduced-motion: reduce) { .ds-plate-clip { animation: none; } }"
+    },
+    {
+      "name": "Return Link",
+      "kind": "button",
+      "refersTo": "return-link",
+      "description": "Ink text link on bright mist with a soft underline that firms on hover.",
+      "html": "<div class=\"ds-mist-field\"><a class=\"ds-return\" href=\"#\">Voltar à orla da mata</a></div>",
+      "css": ".ds-mist-field { background: var(--mist); padding: 1.5rem; } .ds-return { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--sans); font-size: var(--step-0); font-weight: 500; letter-spacing: 0.01em; color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.28em; text-decoration-color: rgb(13 22 16 / 0.35); transition: text-decoration-color 0.4s var(--ease-out); } .ds-return:hover { text-decoration-color: currentColor; } .ds-return:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 2px; }"
+    },
+    {
+      "name": "Skip Link",
+      "kind": "button",
+      "refersTo": "skip-link",
+      "description": "Mist block with Ink label; slides in on keyboard focus.",
+      "html": "<a class=\"ds-skip\" href=\"#\">Skip to content</a>",
+      "css": ".ds-skip { display: inline-block; padding: 0.6rem 1rem; background: var(--mist); color: var(--ink); font-family: var(--sans); font-size: var(--step--1); text-decoration: none; } .ds-skip:focus-visible { outline: 2px solid var(--sun); outline-offset: 4px; border-radius: 2px; }"
+    },
+    {
+      "name": "Depth Gauge",
+      "kind": "custom",
+      "refersTo": "label",
+      "description": "Hairline track, gold position mark and strata names; shows scroll depth through the Depth scene.",
+      "html": "<div class=\"ds-gauge-field\"><div class=\"ds-gauge\"><span class=\"ds-gauge-track\"><span class=\"ds-gauge-mark\"></span></span><ol class=\"ds-gauge-list\"><li class=\"is-active\">Copa</li><li>Sub-bosque</li><li>Chão</li></ol></div></div>",
+      "css": ".ds-gauge-field { background: var(--fir); padding: 2rem; } .ds-gauge { position: relative; display: flex; gap: 1rem; align-items: stretch; font-family: var(--sans); font-size: var(--step--1); font-weight: 500; letter-spacing: 0.02em; color: var(--mist); } .ds-gauge-track { position: relative; width: 1px; background: rgb(233 236 228 / 0.22); } .ds-gauge-mark { position: absolute; left: -3px; top: 0; width: 7px; height: 7px; border-radius: 50%; background: var(--sun); box-shadow: 0 0 0 3px rgb(5 8 6 / 0.55); } .ds-gauge-list { display: grid; gap: 1.6rem; margin: 0; padding: 0.1rem 0; list-style: none; } .ds-gauge-list li { line-height: 1; opacity: 0.74; text-shadow: 0 1px 12px rgb(5 8 6 / 0.85); transition: opacity 0.5s var(--ease-out); } .ds-gauge-list li.is-active, .ds-gauge-list li:hover { opacity: 1; }"
+    },
+    {
+      "name": "Wordmark",
+      "kind": "custom",
+      "refersTo": "display",
+      "description": "FLORESTA in Bodoni Moda 500, letters in individual masks spread edge to edge.",
+      "html": "<div class=\"ds-wordmark-field\"><p class=\"ds-wordmark\" aria-label=\"Floresta\"><span>F</span><span>L</span><span>O</span><span>R</span><span>E</span><span>S</span><span>T</span><span>A</span></p></div>",
+      "css": ".ds-wordmark-field { background: linear-gradient(to top, rgb(5 8 6 / 0.92), rgb(5 8 6 / 0.55) 24%, rgb(5 8 6 / 0) 52%), var(--moss); padding: 2rem 0 1rem; overflow: hidden; } .ds-wordmark { display: flex; justify-content: space-between; margin: 0; font-family: var(--serif); font-weight: 500; font-size: 5.5rem; font-optical-sizing: auto; line-height: 0.86; letter-spacing: 0; color: var(--mist); } .ds-wordmark span { display: block; overflow: clip; padding-top: 0.06em; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Walk Inward",
+    "overview": "FLORESTA is one continuous walk into a single forest: the sunlit edge, the threshold, light through a gap between trunks, the descent from canopy to floor, and the bright mist beyond. Photography is the ground of every scene, never a picture inside a layout. The interface recedes to a hairline nav, a few quiet sentences and one oversized wordmark whose letters stand in the photograph like trunks.\n\nThe system is dark and low-density. Near-black greens hold every scene; type sits on graded photographs behind soft shade gradients, never in boxes. A high-contrast Didone (Bodoni Moda, optical sizing on) carries the voice: thick stems read as trunks, hairlines as mist. A light geometric sans (Albert Sans) carries the few lines of prose and the navigation. Only the final scene inverts, setting ink on bright mist.\n\nMotion is the material that makes the place inhabited: a slow eyes-adjusting reveal, scroll-scrubbed depth, and continuous ground mist. It is opt-in. Every scene is laid out static first and reads complete without script or with reduced motion.",
+    "keyCharacteristics": [
+      "Full-bleed, graded forest photographs as the surface of every scene; no flat panels between them except the ground-black threshold and footer.",
+      "One serif voice for headings and marks, one light sans for prose and controls.",
+      "Legibility from soft shade gradients built on the ground colour, not from boxes or cards.",
+      "Square, unframed image edges; the only lines are 1px hairlines that move or underline.",
+      "Motion opt-in via a `.motion` class set before first paint; reduced motion renders the final static layout."
+    ],
+    "rules": [
+      {
+        "name": "The Shade Is Ground Rule",
+        "body": "Every scrim, text pool and dim is the ground colour at an alpha (`rgb(var(--shade) / a)`), never a neutral grey or pure black. Shadows in this forest are green-black.",
+        "section": "colors"
+      },
+      {
+        "name": "The Small Sun Rule",
+        "body": "The gold appears only as points: a focus ring, a 7px gauge mark, motes of dust in a light shaft. Its rarity is what makes it read as light.",
+        "section": "colors"
+      },
+      {
+        "name": "The Optical Size Rule",
+        "body": "Bodoni Moda always renders with `font-optical-sizing: auto`, so its hairlines stay fine at display sizes and hold up at smaller ones. Never fake the display cut with a static weight.",
+        "section": "typography"
+      },
+      {
+        "name": "The Few Words Rule",
+        "body": "Serif lines are short statements of two to five words. Anything longer is set in the light sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Scrim Belongs To The Layer Rule",
+        "body": "The legibility shade lives on the scene layer, not on the photograph, so it stays put while the image scales and is never re-rasterised with it.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Placement Shade Rule",
+        "body": "Each scrim is shaped to where its words sit (a radial pool at the top-left plus a light top band for the canopy, from the left for the understory, from the bottom-right for the floor). When the words move on phones, the shade moves with them: the canopy's pool drops below the gauge, and the understory gets a wider, stronger radial across mid-frame. A uniform full-frame darkening is not used for legibility; flat ground fills (the hero's veil and dim) exist only as scene transitions.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Smoothstep Feather Rule",
+        "body": "A shade that moves across a photograph ends in a smoothstep feather, not a two-stop fade: the Light scene's sides step 0.8, 0.72, 0.52, 0.28, 0.08, 0 across `clamp(3rem, 1.5rem + 6vw, 9rem)`, so the seam has no visible edge.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do set every photograph full-bleed or as a large unframed plate, graded toward the moss-and-shadow curve in `scripts/optimize-images.mjs` before it ships.",
+      "Do build legibility from ground-colour gradients shaped to the copy's position (`rgb(var(--shade) / a)`).",
+      "Do lay out every scene static first; put sticky frames, initial hidden states and canvases behind `.motion` so reduced motion and no-script render the final layout.",
+      "Do ship a portrait crop for any full-bleed photograph that phones will see, served with `<source media=\"(max-aspect-ratio: 2/3)\">`, and give it its own darker grade when the crop keeps a brighter part of the frame than the landscape grade assumes.",
+      "Do keep Low Sun Gold to points of light: focus rings, the gauge mark, motes.",
+      "Do use the `--ease-out` curve (`cubic-bezier(0.16, 1, 0.3, 1)`) for CSS state transitions and long expo/power eases (1.4 to 3.6s) for reveals."
+    ],
+    "donts": [
+      "Don't put content in cards, bordered boxes, chips or icon tiles; the only lines are moving or underlining 1px hairlines.",
+      "Don't round photograph corners or frame them.",
+      "Don't use CSS, SVG or gradient stand-ins for trees or forest; the forest is photographic.",
+      "Don't buy legibility with a flat full-frame overlay or a neutral grey/black scrim; flat ground fills are for scene transitions only.",
+      "Don't set long text in the Didone or short display statements in the sans."
+    ]
+  }
+}
